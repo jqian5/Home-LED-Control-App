@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-<title>ESP32 GPIO Controller</title>
+<title>LED CONTROLLER</title>
 
 <link rel="stylesheet" href="styles.css">
 <script type="module" src="app.js"></script>
@@ -14,7 +14,7 @@
 
 <div class="card">
 
-  <h1>ESP32 GPIO Control</h1>
+  <h1>LED CONTROLLER</h1>
   <div id="statusBadge" class="status-badge offline">Offline</div>
 
   <!-- Login UI -->
@@ -28,13 +28,13 @@
   <!-- Control UI -->
   <div id="controlBox" style="display:none;">
 
-    <button id="gpio1Btn" class="gpio-button" data-gpio="gpio1">GPIO 1</button>
+    <button id="gpio1Btn" class="gpio-button" data-gpio="gpio1">RED</button>
     <div id="gpio1Status" class="gpio-status">Status: OFF</div>
 
-    <button id="gpio2Btn" class="gpio-button" data-gpio="gpio2">GPIO 2</button>
+    <button id="gpio2Btn" class="gpio-button" data-gpio="gpio2">BLUE</button>
     <div id="gpio2Status" class="gpio-status">Status: OFF</div>
 
-    <button id="gpio3Btn" class="gpio-button" data-gpio="gpio3">GPIO 3</button>
+    <button id="gpio3Btn" class="gpio-button" data-gpio="gpio3">GREEN</button>
     <div id="gpio3Status" class="gpio-status">Status: OFF</div>
 
     <button id="logoutBtn" class="btn logout-btn">Logout</button>
